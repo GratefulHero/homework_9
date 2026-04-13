@@ -1,0 +1,49 @@
+.window {
+    display: none
+}
+
+.button_color {
+    background-color: green;
+    border: 2px solid rgb(0, 0, 0); /* Параметры рамки */
+}
+
+#window_1 {
+    background-color: rgb(252, 89, 89);
+    border: 2px solid rgb(0, 0, 0);
+}
+
+#window_2 {
+    background-color: rgb(101, 238, 101);
+    border: 2px solid rgb(0, 0, 0);
+}
+
+#window_3 {
+    background-color: rgb(107, 107, 252);
+    border: 2px solid rgb(0, 0, 0);
+}
+
+#window_4 {
+    background-color: rgb(252, 89, 89);
+    border: 2px solid rgb(0, 0, 0);
+}
+
+#window_5 {
+    background-color: orange;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+#window_6 {
+    background-color: rgb(101, 238, 101);
+    border: 2px solid rgb(0, 0, 0);
+}
+
+#window_7 {
+    background-color: rgb(107, 107, 252);
+    border: 2px solid rgb(0, 0, 0);
+}
+
+#window_8 {
+    background-color: rgb(220, 41, 236);
+    border: 2px solid rgb(0, 0, 0);
+}
+
